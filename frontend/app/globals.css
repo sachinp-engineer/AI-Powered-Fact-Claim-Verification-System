@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-base text-ink font-body antialiased;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(13, 148, 136, 0.12), transparent 36%),
+    radial-gradient(circle at 85% 10%, rgba(217, 119, 6, 0.1), transparent 34%),
+    linear-gradient(135deg, #f2f5f7 0%, #eef4f5 45%, #edf1f6 100%);
+  min-height: 100vh;
+}
+
+.grid-pattern {
+  background-image: linear-gradient(rgba(10, 26, 47, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10, 26, 47, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

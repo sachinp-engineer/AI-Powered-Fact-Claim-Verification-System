@@ -1,0 +1,59 @@
+{
+  "original_text": "NASA confirmed that 2023 was the hottest year on record globally...",
+  "source_url": null,
+  "ai_generated_probability": 42,
+  "claims": [
+    {
+      "claim": "2023 was the hottest year on record globally.",
+      "search_queries": [
+        "2023 hottest year on record WMO report",
+        "NASA global temperature 2023 record",
+        "NOAA annual global climate report 2023"
+      ],
+      "verdict": "TRUE",
+      "confidence": 91,
+      "explanation": "Multiple authoritative climate agencies report 2023 as the warmest year in instrumental records.",
+      "evidence": [
+        {
+          "title": "WMO confirms 2023 as warmest year",
+          "url": "https://example.org/wmo-2023-record",
+          "source": "example.org",
+          "snippet": "The WMO states 2023 broke global temperature records...",
+          "relevance_score": 0.89
+        }
+      ],
+      "conflicting_viewpoints": []
+    },
+    {
+      "claim": "The Great Wall of China is visible from the Moon with the naked eye.",
+      "search_queries": [
+        "Great Wall visible from Moon fact check",
+        "NASA Great Wall visibility from space",
+        "myth Great Wall seen from Moon"
+      ],
+      "verdict": "FALSE",
+      "confidence": 95,
+      "explanation": "Space agencies and astronaut accounts classify this as a common myth.",
+      "evidence": [
+        {
+          "title": "NASA: Great Wall visibility myth",
+          "url": "https://example.org/nasa-great-wall-myth",
+          "source": "example.org",
+          "snippet": "Astronauts report the wall is generally not visible to the naked eye...",
+          "relevance_score": 0.92
+        }
+      ],
+      "conflicting_viewpoints": [
+        "Some popular media repeats the claim without astronaut evidence."
+      ]
+    }
+  ],
+  "meta": {
+    "total_claims": 2,
+    "verdict_counts": {
+      "TRUE": 1,
+      "FALSE": 1
+    },
+    "average_confidence": 93.0
+  }
+}
